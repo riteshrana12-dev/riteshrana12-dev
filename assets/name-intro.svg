@@ -14,7 +14,7 @@
   </defs>
 
   <!-- Stage 1: greeting, fades in then fades out -->
-  <text x="50%" y="100%" text-anchor="middle" dominant-baseline="middle"
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
         font-family="'Poppins','Fira Code',sans-serif" font-weight="600"
         font-size="48" fill="#ffffff" opacity="0">
     👋 Hi there, I'm
@@ -41,8 +41,8 @@
   </text>
 
 
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
-        font-family="'Poppins','Fira Code',sans-serif" font-weight="700"
+  <text x="50%" y="100%" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Poppins','Fira Code',sans-serif" font-weight="600"
         font-size="88" fill="url(#nameGrad)" filter="url(#softGlow)">
     <tspan opacity="0">A<animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.5s" fill="freeze"/></tspan>
     <tspan opacity="0">I<animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.5s" fill="freeze"/></tspan>
