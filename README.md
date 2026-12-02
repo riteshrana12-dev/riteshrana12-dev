@@ -1,6 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:312E81,100:0891B2&text=Ritesh%20Kumar%20Rana&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=AI-Powered%20Full%20Stack%20Developer&descAlignY=60&descSize=19&animation=fadeIn" alt="Ritesh Kumar Rana — AI-Powered Full Stack Developer" />
+<div align="center">
+
+  <img src="./assets/name-intro.svg"
+       alt="Ritesh Rana"
+       width="100%"/>
+
+</div>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Building+AI-native+software;LLM+Applications+%7C+Agentic+Workflows;Full+Stack+%7C+Real-Time+Systems+%7C+Cloud;From+Ideas+to+Deployed+Products" alt="AI engineering, full stack development and cloud" /></a>
 
