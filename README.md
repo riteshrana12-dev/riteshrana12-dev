@@ -1,10 +1,8 @@
 <div align="center">
 
-<div align="center">
-
-  <img src="./assets/name-intro.svg"
-       alt="Ritesh Rana"
-       width="100%"/>
+<img src="./assets/name-intro.svg"
+     alt="Ritesh Rana - AI-Powered Full Stack Developer"
+     width="100%"/>
 
 </div>
 
