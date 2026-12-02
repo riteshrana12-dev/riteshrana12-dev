@@ -1,159 +1,201 @@
 <div align="center">
 
-<img src="./assets/name-intro.svg" alt="Ritesh Rana" width="600"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:312E81,100:0891B2&text=Ritesh%20Kumar%20Rana&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=AI-Powered%20Full%20Stack%20Developer&descAlignY=60&descSize=19&animation=fadeIn" alt="Ritesh Kumar Rana — AI-Powered Full Stack Developer" />
 
-**Full-Stack Product Engineer** - building production-grade systems, one deployed idea at a time.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Building+AI-native+software;LLM+Applications+%7C+Agentic+Workflows;Full+Stack+%7C+Real-Time+Systems+%7C+Cloud;From+Ideas+to+Deployed+Products" alt="AI engineering, full stack development and cloud" /></a>
 
-**Currently Building** -> [AgentCV](https://github.com/riteshrana12-dev/AgentCV.git)
+**Intelligent applications. Reliable systems. Meaningful products.**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=90&lines=React+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+AWS;Sandboxed+%26+Real-Time+Systems+Builder;Leveling+Up+in+Applied+GenAI+%F0%9F%8C%B1" alt="Typing SVG" />
-</a>
-
-</div>
-
-<br/>
-
-## 🤝 Connect with Me  
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/riteshrana12-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=BB00FF)](https://www.linkedin.com/in/ritesh-rana12)
-[![Gmail](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF)](mailto:ranaritesh677@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=riteshrana12-dev&color=bb00ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/riteshrana12-dev?style=for-the-badge&color=00F0FF&labelColor=0D1117" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/riteshrana12-dev?style=for-the-badge&color=BB00FF&labelColor=0D1117" alt="Stars"/>
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riteshrana12-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritesh-rana12/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:ranaritesh677@gmail.com)
 
 </div>
 
----
+## 🧠 About Me
 
-## 💫 What I Do · What I'm Learning · What I've Built
+I'm an **AI-powered Full Stack Developer** working at the intersection of software engineering and applied artificial intelligence. I build and deploy intelligent web applications by connecting LLMs, AI agents, APIs, databases and modern user interfaces into complete products.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3200&pause=1100&color=C9D1D9&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=170&lines=%F0%9F%9A%80+I+architect+full-stack+systems%2C+frontend+to+infra;%F0%9F%90%B3+I+design+sandboxed%2C+secure+code+execution+environments;%F0%9F%94%8C+I+build+real-time+systems%3A+CRDT+sync%2C+WebSockets+at+scale;%E2%9A%A1+I+shipped+ColabCode%2C+SecondBrain%2C+and+CodeScale+to+production;%F0%9F%8C%B1+I%27m+leveling+up+in+GenAI%3A+RAG%2C+vector+search%2C+LLM+backends;%F0%9F%93%9C+I+hold+a+Govt.+of+India+Copyright+for+AlgoEngine" alt="Typing SVG" />
-</a>
+My approach combines conventional software engineering with AI-native development — from designing backend architecture and agent workflows to building responsive interfaces and deploying applications to the cloud.
 
-<br/>
+I use AI not only as a product capability, but also as an engineering tool to prototype, debug, refactor and ship software faster.
 
-- 🎓 B.E. Computer Engineering @ VCET, Mumbai University (Expected 2027)
-- 🌟 GSSoC 2026 - Open Source Contributor
-- 📜 Government of India Copyright Registration holder - AlgoEngine
-- 💭 Belief: *every line of code should directly solve a user problem*
+- 🎓 B.E. Computer Engineering · VCET, Mumbai University · Expected 2027
+- 💼 Former Software Development Intern at Arham Fintech
+- 🌐 Open-source contributor · GSSoC 2026
+- 📍 Mumbai, India
+- 🤝 Open to Full Stack and Applied AI engineering opportunities
 
----
-
-## 🎯 Current Focus
-- 🚀 **Shipped:** ColabCode - a sandboxed, multi-language, real-time collaborative code editor
-- 🧠 **Deep diving into:** Agentic AI & GenAI - RAG pipelines, vector search, multi-agent orchestration, LLM-integrated backends
-- 🤝 **Open to:** Full-Stack Engineer roles, with a growing GenAI/Agentic AI edge
-- 💬 **Ask me about:** sandboxed execution, CRDT sync, WebSocket scaling, agentic workflows, running an AI stack at $0 cost
----
-
-## ⚙️ Tech Arsenal
-
-<div align="center">
-  
-### 🟢 Core Stack - daily driver
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=dark" />
-
-### 🔵 Backend & Data
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,prisma&theme=dark" />
-
-### 🟣 Currently Leveling Up
-<img src="https://skillicons.dev/icons?i=redis,docker,aws&theme=dark" />
-
-### 🟠 Tools & Workflow
-<img src="https://skillicons.dev/icons?i=git,docker,postman,githubactions&theme=dark" />
-
-### 🤖 GenAI, Agentic AI & Vector DBs
-<img src="https://api.iconify.design/simple-icons:langchain.svg?color=white" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:langgraph.svg?color=white" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:huggingface.svg?color=%23FFD21E" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:ollama.svg?color=white" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:pinecone.svg?color=white" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:weaviate.svg?color=%23FF6B35" width="48" height="48"/>
-<img src="https://api.iconify.design/simple-icons:postgresql.svg?color=%234169E1" width="48" height="48"/>
-
----
-</div>
-
-## 🧠 Tech Stack Overview
+## ⚡ What I Build
 
 <table>
-  <tr>
-    <td align="center" width="250" valign="top">
-      ⚙️ <b>Backend & APIs</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:socketdotio.svg?color=white" width="48" height="48"/>
-    </td>
-
-  <td align="center" width="250" valign="top">
-      🗄️ <b>Database & ORM</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="48" height="48"/>
-  </td>
-
-  <td align="center" width="250" valign="top">
-      ☁️ <b>Cloud & DevOps</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:render.svg?color=%2346E3B7" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48"/>
-  </td>
-
-  <td align="center" width="250" valign="top">
-      🎨 <b>Frontend & Tools</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:shadcnui.svg?color=white" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:framer.svg?color=%230055FF" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48"/>
-      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48"/>
-  </td>
-
-  <td align="center" width="250" valign="top">
-      🤖 <b>GenAI, Agentic AI & Vector DBs</b><br/><br/>
-      <img src="https://api.iconify.design/simple-icons:langchain.svg?color=white" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:langgraph.svg?color=white" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:huggingface.svg?color=%23FFD21E" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:ollama.svg?color=white" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:pinecone.svg?color=white" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:weaviate.svg?color=%23FF6B35" width="48" height="48"/>
-      <img src="https://api.iconify.design/simple-icons:postgresql.svg?color=%234169E1" width="48" height="48"/>
-  </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 Applied AI & Agentic Systems</h3>
+<ul><li>LLM-powered applications and AI assistants</li><li>Agent orchestration and function calling</li><li>RAG, embeddings and semantic retrieval</li><li>Structured outputs and conversational workflows</li><li>Voice-enabled AI experiences</li></ul>
+</td>
+<td width="50%" valign="top">
+<h3>💻 Full Stack Engineering</h3>
+<ul><li>End-to-end web applications</li><li>Type-safe APIs and responsive interfaces</li><li>Authentication and authorization</li><li>Database design and application state</li><li>Product development from idea to deployment</li></ul>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>⚙️ Backend & System Design</h3>
+<ul><li>Microservices and asynchronous job processing</li><li>Redis queues and pub/sub</li><li>WebSockets, WebRTC and SSE streaming</li><li>CRDT-based collaborative systems</li><li>Containerized code execution</li></ul>
+</td>
+<td valign="top">
+<h3>☁️ Cloud & AI-Native Development</h3>
+<ul><li>Docker and AWS deployment</li><li>CI/CD and cloud-hosted applications</li><li>AI-assisted prototyping and debugging</li><li>Latency-conscious, cost-aware engineering</li><li>Production troubleshooting and iteration</li></ul>
+</td>
+</tr>
 </table>
 
+## 🛠️ Technology Stack
 
+<div align="center">
 
-## 🚀 Featured Projects & Production Work
- 
-| Project | Description | Tech Stack | Link |
-|---|---|---|---|
-| **ColabCode** | Real-time collaborative IDE for technical interviews and pair programming. Decoupled React frontend (Vercel) talking to a sandboxed Node.js/Socket.io backend (AWS EC2). Yjs CRDT editor with per-file isolation and zero-data-loss late-joiner sync. Docker-sandboxed execution engine (JS/Python/C++/Bash) - network disabled, 128MB memory cap, hard timeout kill. WebSockets scaled via Redis pub/sub with room presence tracking. | `TypeScript` `Socket.io` `Redis` `Docker` `WebRTC` `AWS EC2` | [Live](https://colab-code-rho.vercel.app/) · [GitHub](https://github.com/riteshrana12-dev/ColabCode) |
-| **SecondBrain** | Full-stack AI-powered personal knowledge manager - an external memory for videos, tweets, PDFs, links, and notes. Full RAG pipeline built from scratch (embed → vector search → context injection → inference, no framework abstraction). Async fire-and-forget save flow cut perceived latency from 3–5s to near-instant. Fixed a production cross-domain auth bug (JWT cookie `sameSite` config). Entire AI/infra stack runs at $0 cost, no OpenAI dependency. | `React` `MongoDB Atlas` `Jina AI` `Groq` `JWT` | [Live](https://second-brain-drab-two.vercel.app) · [GitHub](https://github.com/riteshrana12-dev/SecondBrain) |
-| **CodeScale** | Full-stack coding judge platform with AI-guided DSA practice. Server-side execution engine via `child_process` with sandboxed isolation, 9s timeout, and safe temp files. MongoDB schema (Mongoose) for users, problems, submissions, and per-difficulty scoring. JWT auth with HTTP-only cookies, bcrypt hashing, Zod validation, and admin role-based access. Integrated Groq (LLaMA 3.1 8B) for AI guidance plus a Dry Run Canvas with `react-sketch-canvas`. | `Node.js` `Express` `MongoDB` `Groq` `JWT` | [Live](https://code-scale.vercel.app) · [GitHub](https://github.com/riteshrana12-dev/codeScale) |
-| **GlassyUI-Components** - Open Source | Fixed UI theme inconsistencies across 29 pages by building a shared `PageShell` layout for a unified visual identity across the library. | `React` `TypeScript` `Open Source` | [Repo](https://github.com/Jaishree2310/GlassyUI-Components) |
-| **ReactPlay** - Open Source | Added reusable Skeleton UI components to improve loading feedback and overall responsiveness across the platform. | `React` `Open Source` | [Repo](https://github.com/reactplay/react-play) |
- 
+### Artificial Intelligence & Agentic Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-312E81?style=for-the-badge&logo=langgraph&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Jina AI](https://img.shields.io/badge/Jina_AI-009191?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-0891B2?style=for-the-badge)
+
+### Vector Databases & Retrieval
+
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-111827?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FFB000?style=for-the-badge)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Atlas Vector Search](https://img.shields.io/badge/Atlas_Vector_Search-00684A?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### AI-Powered Developer Workflow
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/OpenAI_Codex-111827?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
+
+### Languages & Frontend
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,nextjs,tailwind&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind" />
+
+`shadcn/ui` · `Zustand` · `Framer Motion`
+
+### Backend & Distributed Systems
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,kafka&theme=dark" alt="Node.js, Express, FastAPI, Redis, Kafka" />
+
+`REST APIs` · `Pydantic` · `RQ` · `BullMQ` · `Socket.io` · `WebRTC` · `SSE` · `Yjs`
+
+### Databases, ORM & Authentication
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,prisma&theme=dark" alt="PostgreSQL, MongoDB, Supabase, Firebase, Prisma" />
+
+`Mongoose` · `JWT` · `Clerk` · `Zod` · `DynamoDB`
+
+### Cloud, DevOps & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,git,github,vercel,postman,vscode&theme=dark" alt="AWS, Docker, Nginx, GitHub Actions, Git, GitHub, Vercel, Postman, VS Code" />
+
+`AWS EC2` · `S3` · `Render` · `CI/CD`
+
+</div>
+
+## 🚀 Featured Projects
+
+> From AI agents and retrieval systems to real-time infrastructure — a portfolio of end-to-end engineering.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Forge</h3>
+<p><b>Agentic AI · AI App Builder</b></p>
+<p>Turns natural-language prompts into working web apps, with a tool-calling improvement agent, streamed file updates and live previews.</p>
+<p><code>Next.js · TypeScript · Gemini · Prisma · PostgreSQL · Clerk</code></p>
+<a href="https://github.com/riteshrana12-dev/vibe_agentic_app_builder"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+<a href="https://vibe-agentic-app-builder.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-312E81?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>AgentCV</h3>
+<p><b>AI Agents · Voice AI</b></p>
+<p>Resume analysis with LangGraph workflows, asynchronous Redis queues and a voice-enabled AI interview agent across three microservices.</p>
+<p><code>Python · FastAPI · LangGraph · LangChain · Next.js · Redis · WebRTC</code></p>
+<a href="https://github.com/riteshrana12-dev/AgentCV"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>SecondBrain</h3>
+<p><b>Generative AI · RAG</b></p>
+<p>Personal knowledge platform with an end-to-end RAG pipeline, semantic retrieval and asynchronous content embeddings.</p>
+<p><code>React · TypeScript · MongoDB Atlas · Jina AI · Groq</code></p>
+<a href="https://github.com/riteshrana12-dev/SecondBrain"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+<a href="https://second-brain-drab-two.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-312E81?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>ColabCode</h3>
+<p><b>Real-Time Systems · Developer Tools</b></p>
+<p>Collaborative browser IDE with CRDT synchronization, shared files, live video, PTY terminals and Docker-isolated execution.</p>
+<p><code>TypeScript · Socket.io · Yjs · Redis · Docker · AWS EC2</code></p>
+<a href="https://github.com/riteshrana12-dev/ColabCode"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+<a href="https://colab-code-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-312E81?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>CodeScale</h3>
+<p><b>AI-Powered EdTech · Coding Judge</b></p>
+<p>Algorithmic practice platform with live code execution, AI-guided DSA assistance, analytics and leaderboards.</p>
+<p><code>React · Node.js · Express · MongoDB · Groq</code></p>
+<a href="https://github.com/riteshrana12-dev/codeScale"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+<a href="https://code-scale.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-312E81?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+</td>
+<td width="50%" valign="top"><h3>Explore more</h3><p>More experiments, engineering work and open-source contributions.</p><a href="https://github.com/riteshrana12-dev?tab=repositories">View all repositories</a></td>
+</tr>
+</table>
+
 ---
+
+## 💼 Professional Experience
+
+**Software Development Intern — Arham Fintech**  
+`July 2026 – September 2026`
+
+- Worked on a live internal HRMS platform used company-wide across web and mobile applications.
+- Resolved frontend and backend bugs involving UI behavior, feature functionality and data handling.
+- Contributed to application stability through production troubleshooting and fixes.
+
+## 🌐 Open Source & Recognition
+
+| Contribution / Achievement | Impact |
+| :--- | :--- |
+| **[GlassyUI](https://github.com/Jaishree2310/GlassyUI-Components)** | Unified UI themes across 29 pages using a reusable PageShell layout. |
+| **[ReactPlay](https://github.com/reactplay/react-play)** | Added reusable Skeleton UI components to improve loading feedback. |
+| **GSSoC 2026** | Open-source contributor. |
+| **Government of India Copyright Registration** | Received copyright registration for an algorithmic assessment platform. |
+
+## 🔬 Current Engineering Focus
+
+```yaml
+applied_ai:
+  - Agentic workflows and LLM orchestration
+  - Retrieval-augmented generation and vector search
+  - Context-aware and voice-enabled AI applications
+
+software_engineering:
+  - Reliable APIs and asynchronous architectures
+  - Real-time communication and distributed systems
+  - Performance, security and cloud deployment
+
+engineering_workflow:
+  - AI-assisted development with human review
+  - Iterative prototyping, debugging and delivery
+```
 
 ## 🏆 GitHub Trophies
 
@@ -178,7 +220,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=riteshrana12-dev&hide_border=true&background=0D1117&stroke=00F0FF&ring=BB00FF&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
+<img src="https://streak-stats.demolab.com/?user=riteshrana12-dev&hide_border=true&background=0D1117&stroke=00F0FF&ring=BB00FF&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=riteshrana12-dev&theme=react-dark&bg_color=0D1117&color=00F0FF&line=BB00FF&point=ffffff&area=true&hide_border=true"/>
 
@@ -201,8 +243,8 @@
 
 <div align="center">
 
-**Focus:** Full-stack product engineering - turning system-design ideas into deployed, reliable software.
-**Growing edge:** Applied GenAI - RAG, vector search, and LLM-integrated backends, on top of a solid full-stack foundation.
+**Focus:** AI-powered full stack engineering — turning ideas into intelligent, reliable, deployed products.  
+**Current focus:** Agentic AI, RAG, LLM-integrated backends and scalable system design.
 
 *"Code is like humor. When you have to explain it, it's bad."*
 
@@ -215,7 +257,7 @@
 
 📫 Let's connect and build something amazing together!  
 [![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/riteshrana12-dev)
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/riteshrana12-dev)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/ritesh-rana12/)
 
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=riteshrana12-dev&color=blueviolet&style=flat)
