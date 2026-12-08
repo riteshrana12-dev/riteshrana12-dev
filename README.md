@@ -130,6 +130,7 @@ I use AI not only as a product capability, but also as an engineering tool to pr
 <p>Resume analysis with LangGraph workflows, asynchronous Redis queues and a voice-enabled AI interview agent across three microservices.</p>
 <p><code>Python · FastAPI · LangGraph · LangChain · Next.js · Redis · WebRTC</code></p>
 <a href="https://github.com/riteshrana12-dev/AgentCV"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Source code" /></a>
+<a href="https://agent-cv-henna.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-312E81?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
 </td>
 </tr>
 <tr>
