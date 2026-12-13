@@ -31,7 +31,7 @@ I use AI not only as a product capability, but also as an engineering tool to pr
 - 🤝 Open to Full Stack and Applied AI engineering opportunities
 
 ## ⚡ What I Build
-
+<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -54,6 +54,7 @@ I use AI not only as a product capability, but also as an engineering tool to pr
 </td>
 </tr>
 </table>
+</div>
 
 ## 🛠️ Technology Stack
 
