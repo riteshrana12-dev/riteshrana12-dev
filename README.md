@@ -1,16 +1,20 @@
 <div align="center">
+
 <img src="./assets/name-intro.svg"
-     alt="Ritesh Rana - AI-Powered Full Stack Developer"
+     alt="Ritesh Rana - Full Stack Developer | Applied AI Engineer"
      width="100%"/>
 
+<br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Full+Stack+%26+Applied+AI+Engineering;Agentic+AI+%7C+Voice+AI+%7C+RAG;Backend+Architecture+%7C+Real-Time+Systems" alt="AI engineering, full stack development and cloud" /></a>
-
-**Full Stack & Applied AI Engineer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riteshrana12-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritesh-rana12/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:ranaritesh677@gmail.com)
+<a href="https://github.com/riteshrana12-dev">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/ritesh-rana12/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:ranaritesh677@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/>
+</a>
 
 </div>
 
