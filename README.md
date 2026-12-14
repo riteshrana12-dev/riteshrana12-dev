@@ -4,8 +4,6 @@
      alt="Ritesh Rana - Full Stack Developer | Applied AI Engineer"
      width="100%"/>
 
-<br/>
-
 <a href="https://github.com/riteshrana12-dev">
   <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
